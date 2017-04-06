@@ -2,7 +2,7 @@
 ***
 Download ISO [Ubuntu 16.04.2 LTS](http://releases.ubuntu.com/16.04.2/ubuntu-16.04.2-desktop-amd64.iso)
 ***
-Open Hyper-V and select new
+Open Hyper-V and select "new"
 ![](https://preview.ibb.co/g4mLqa/1.png)
 ***
 Name your install
