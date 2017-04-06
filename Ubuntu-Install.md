@@ -12,7 +12,7 @@ Assign Memory
 ![](https://preview.ibb.co/f4MWwF/3.png)
 ***
 Configure Networking 
-https://preview.ibb.co/nn8BwF/4.png
+![](https://preview.ibb.co/nn8BwF/4.png)
 ***
 Configure Disk Space
 ![](https://preview.ibb.co/ksFfqa/5.png)
