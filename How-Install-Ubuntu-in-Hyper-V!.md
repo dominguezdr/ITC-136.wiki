@@ -1,4 +1,4 @@
-**_This documents how to download and install Ubuntu on a Hyper-V!_**
+**_How to install Ubuntu in Hyper-V!_**
 ***
 Download ISO [Ubuntu 16.04.2 LTS Download Link](http://releases.ubuntu.com/16.04.2/ubuntu-16.04.2-desktop-amd64.iso)
 ***
