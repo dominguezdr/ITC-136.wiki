@@ -22,4 +22,8 @@ Configure Disk Space
 Mount ISO
 ![](https://preview.ibb.co/g9F23v/6.png)
 ***
-Complete Installation, reboot virtual machine. 
+Complete Ubuntu Installation, choose keyboard and localization preference. 
+***
+Reboot virtual machine. 
+***
+**Done!**
