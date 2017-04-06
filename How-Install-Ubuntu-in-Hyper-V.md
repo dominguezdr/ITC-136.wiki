@@ -20,7 +20,7 @@ Configure Disk Space
 Mount ISO
 ![](https://preview.ibb.co/g9F23v/6.png)
 ***
-Partition disk space if necessary. Continue with installation of Ubuntu. 
+Partition disk space if necessary. Continue with installation in Ubuntu. 
 ***
 Reboot virtual machine. 
 ***
