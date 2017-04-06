@@ -1,8 +1,8 @@
-_This documents how to download and install Ubuntu on a Virtual Machine!_ 
+_This documents how to download and install Ubuntu on a Hyper-V!_ 
 ***
 Download ISO [Ubuntu 16.04.2 LTS Download Link](http://releases.ubuntu.com/16.04.2/ubuntu-16.04.2-desktop-amd64.iso)
 ***
-Open VM ware and start new installation
+Open Hyper-V and start new installation
 ![](https://preview.ibb.co/g4mLqa/1.png)
 ***
 Name your install
@@ -11,7 +11,7 @@ Name your install
 Assign Memory
 ![](https://preview.ibb.co/f4MWwF/3.png)
 ***
-Configure Networking 
+Configure Networking Device
 ![](https://preview.ibb.co/nn8BwF/4.png)
 ***
 Configure Disk Space
@@ -20,7 +20,7 @@ Configure Disk Space
 Mount ISO
 ![](https://preview.ibb.co/g9F23v/6.png)
 ***
-Partition space if necessary. Complete installation in Ubuntu. 
+Partition disk space if necessary. Continue with installation of Ubuntu. 
 ***
 Reboot virtual machine. 
 ***
