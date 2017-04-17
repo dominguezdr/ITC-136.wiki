@@ -20,12 +20,16 @@ Configure Disk Space
 Mount ISO
 ![](https://preview.ibb.co/g9F23v/6.png)
 ***
-Hyper-V will now launch a virtualization of Ubuntu. Choose language and keyboard settings.  
+Hyper-V will now launch Ubuntu. Choose language and keyboard settings.  
 ![](https://preview.ibb.co/hL9R0k/832317_orig.jpg)
 ***
-Choose to partition and encrypt drives if necessary
+Partition and encrypt drives if necessary
 ![](http://www.itzgeek.com/wp-content/uploads/2014/10/Ubntu-14.10-Erase-and-Install-Ubuntu.png) 
 ***
-Reboot virtual machine. 
+Continue with install process
+![](https://upload.wikimedia.org/wikipedia/commons/5/5d/Ubuntu_16.04_Install_screen.PNG)
+***
+Remove media and Reboot virtual machine
+![](http://www.tecmint.com/wp-content/uploads/2016/10/Installation-of-Ubuntu-16.10-Complete.png)
 ***
 **Done!**
