@@ -20,8 +20,11 @@ Configure Disk Space
 Mount ISO
 ![](https://preview.ibb.co/g9F23v/6.png)
 ***
-Continue with installation in Ubuntu. Partition disk space if necessary. 
+Hyper-V will now launch a virtualization of Ubuntu. Choose language and keyboard settings.  
 ![](https://preview.ibb.co/hL9R0k/832317_orig.jpg)
+***
+Choose to partition and encrypt drives if necessary
+![](http://www.itzgeek.com/wp-content/uploads/2014/10/Ubntu-14.10-Erase-and-Install-Ubuntu.png) 
 ***
 Reboot virtual machine. 
 ***
