@@ -21,7 +21,7 @@ Mount ISO
 ![](https://preview.ibb.co/g9F23v/6.png)
 ***
 Continue with installation in Ubuntu. Partition disk space if necessary. 
-![](www.linuxandubuntu.com/uploads/2/1/1/5/21152474/832317_orig.jpg?482)
+![](https://preview.ibb.co/hL9R0k/832317_orig.jpg)
 ***
 Reboot virtual machine. 
 ***
