@@ -26,10 +26,10 @@ Hyper-V will now launch Ubuntu. Choose language and keyboard settings.
 Partition and encrypt drives if necessary
 ![](http://www.itzgeek.com/wp-content/uploads/2014/10/Ubntu-14.10-Erase-and-Install-Ubuntu.png) 
 ***
-Continue with install process
+Continue with install process (may take 15-30 mins)
 ![](https://upload.wikimedia.org/wikipedia/commons/5/5d/Ubuntu_16.04_Install_screen.PNG)
 ***
-Remove media and Reboot virtual machine
+Remove media and reboot virtual machine once installation completes 
 ![](http://www.tecmint.com/wp-content/uploads/2016/10/Installation-of-Ubuntu-16.10-Complete.png)
 ***
 **Done!**
