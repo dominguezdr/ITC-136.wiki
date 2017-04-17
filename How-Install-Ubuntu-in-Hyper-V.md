@@ -17,7 +17,7 @@ Configure Networking.
 Configure Disk Space.
 ![](https://preview.ibb.co/ksFfqa/5.png)
 ***
-Mount ISO.
+Mount ISO. Click on finish.
 ![](https://preview.ibb.co/g9F23v/6.png)
 ***
 Hyper-V will now launch Ubuntu. Choose language and keyboard settings.  
