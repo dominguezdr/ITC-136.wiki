@@ -1,4 +1,4 @@
-**# The following is an MIT LICENSE agreement form found on the "choosealicense.com" website. **
+** The following is an MIT LICENSE agreement form found on the "choosealicense.com" website. **
 ***
 The MIT LICENSE is "a short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code."
 ***
