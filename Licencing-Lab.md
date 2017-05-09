@@ -1,7 +1,7 @@
 ******The following is the MIT license agreement form found on [choosealicense.com](https://choosealicense.com/)******
 
 
-The MIT License originated at the Massachusetts Institute of Technology (MIT) it is *"a short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code."* A permissive license allows *"people do anything they want with your code as long as they provide attribution back to you and don’t hold you liable"* while puts only very limited restriction on use.
+The MIT License originated at the Massachusetts Institute of Technology (MIT) as *"a short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code."* A permissive license allows *"people do anything they want with your code as long as they provide attribution back to you and don’t hold you liable"* while puts only very limited restriction on use.
 ***
 
 MIT License
